@@ -3,6 +3,8 @@
 
 **Do Solana launch pools keep trading a week and a month after creation?** Aftermint turns timestamped CoinGecko on-chain records into an auditable, address-level report. Compare two venues at three USD activity thresholds; inspect the original markets, filter and sort the ledger, and export the underlying observations. This is informational only: no wallet, signatures, trades, paid services or API keys.
 
+[Open the public Netlify study](https://aftermint-solana.netlify.app/). No login needed.
+
 ## Run locally
 
 Requires Node.js 22+ for tests/collection and Python 3 for the local server. No dependencies to install.
